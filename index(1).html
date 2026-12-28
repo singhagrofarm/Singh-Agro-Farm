@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Singh Agro Farm - Dairy and Agriculture">
+  <title>Singh Agro Farm | Dairy & Agriculture</title>
+  <style>
+    :root{--green:#176b3a;--deep:#0d4327;--gold:#e8b84a;--cream:#fffaf0;--ink:#203027}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0002}
+    .nav{max-width:1150px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .brand{font-size:1.35rem;font-weight:800;letter-spacing:.3px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:17px;flex-wrap:wrap;font-size:.95rem}nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(120deg,#0d4327ee,#176b3add),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;text-align:center;padding:90px 20px}
+    .hero h1{font-size:clamp(2.1rem,6vw,4rem);margin:0 0 12px}.hero p{font-size:1.15rem;max-width:700px;margin:0 auto 25px}
+    .btn{display:inline-block;padding:11px 20px;border-radius:30px;background:var(--gold);color:#1e2b20;font-weight:700;margin:5px}
+    .btn.outline{background:transparent;border:2px solid white;color:white}
+    .wrap{max-width:1150px;margin:auto;padding:58px 20px}
+    .section-title{text-align:center;margin:0 0 10px;color:var(--deep);font-size:2rem}
+    .sub{text-align:center;max-width:720px;margin:0 auto 30px;color:#617066}
+    .choices,.cards,.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+    .choice,.card,.panel{background:white;border-radius:16px;overflow:hidden;box-shadow:0 5px 22px #163d2512;border:1px solid #e8eee9}
+    .choice{padding:28px;text-align:center;background:var(--cream)}
+    .choice .icon{font-size:2.8rem}.choice h3{color:var(--deep);margin:8px 0}
+    .card{padding:22px}.card h3{color:var(--green);margin:0 0 8px}.card p{margin:0;color:#5c6b61}
+    .band{background:var(--cream)}
+    .about{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+    .about-box{background:var(--deep);color:white;border-radius:18px;padding:28px}
+    .about-box strong{color:var(--gold)}
+    .contact-card{padding:22px;background:#f7faf7;border-radius:14px}
+    .contact-card h3{margin-top:0;color:var(--deep)}
+    .contact-card a{display:block;margin:8px 0;color:var(--green);font-weight:700;overflow-wrap:anywhere}
+    .social{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}
+    .social a{display:inline-block;background:#e8f3eb;padding:9px 13px;border-radius:22px}
+    footer{background:#092f1c;color:#eaf3ec;text-align:center;padding:25px 15px}
+    footer small{color:#c2d4c7}
+    @media(max-width:650px){.nav{justify-content:center}nav{justify-content:center}.hero{padding:68px 16px}.about{grid-template-columns:1fr}.wrap{padding:44px 16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="#home">Singh <span>Agro-Farm</span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#dairy">Dairy</a><a href="#agriculture">Agriculture</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <h1>Singh Agro-Farm</h1>
+    <p>डेयरी और कृषि — खेती एवं पशुपालन से जुड़ी हमारी सेवाओं और उत्पादों की जानकारी एक ही जगह।</p>
+    <a class="btn" href="#dairy">Dairy Section</a>
+    <a class="btn outline" href="#agriculture">Agriculture Section</a>
+  </section>
+
+  <section class="wrap">
+    <h2 class="section-title">हमारे दो मुख्य विकल्प</h2>
+    <p class="sub">अपनी जरूरत के अनुसार डेयरी या कृषि सेक्शन देखें।</p>
+    <div class="choices">
+      <a class="choice" href="#dairy"><div class="icon">🥛</div><h3>Dairy Farm</h3><p>दूध और दूध से बने उत्पाद</p></a>
+      <a class="choice" href="#agriculture"><div class="icon">🌾</div><h3>Agriculture</h3><p>फसलें और कृषि से जुड़ी जानकारी</p></a>
+    </div>
+  </section>
+
+  <section class="band" id="dairy">
+    <div class="wrap">
+      <h2 class="section-title">🥛 Dairy Farm</h2>
+      <p class="sub">हमारे डेयरी सेक्शन में उपलब्ध प्रमुख उत्पादों की जानकारी। उपलब्धता और ऑर्डर के लिए संपर्क करें।</p>
+      <div class="cards">
+        <article class="card"><h3>ताज़ा दूध</h3><p>दूध की उपलब्धता और कीमत जानने के लिए हमसे संपर्क करें।</p></article>
+        <article class="card"><h3>दही</h3><p>दही के ऑर्डर और उपलब्धता के लिए फोन या WhatsApp करें।</p></article>
+        <article class="card"><h3>पनीर</h3><p>पनीर की जानकारी और ऑर्डर के लिए संपर्क करें।</p></article>
+        <article class="card"><h3>घी और मक्खन</h3><p>घी एवं मक्खन की उपलब्धता के बारे में पूछें।</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="agriculture">
+    <h2 class="section-title">🌾 Agriculture</h2>
+    <p class="sub">कृषि और प्रमुख फसलों से जुड़ी जानकारी। फसल या उत्पाद के बारे में पूछताछ के लिए संपर्क करें।</p>
+    <div class="cards">
+      <article class="card"><h3>धान</h3><p>धान की फसल और उपलब्धता से जुड़ी जानकारी।</p></article>
+      <article class="card"><h3>गेहूँ</h3><p>गेहूँ की फसल और कृषि संबंधी जानकारी।</p></article>
+      <article class="card"><h3>सरसों</h3><p>सरसों की फसल से जुड़ी जानकारी।</p></article>
+      <article class="card"><h3>चना और अरहर</h3><p>दलहनी फसलों के बारे में पूछताछ करें।</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap about">
+      <div>
+        <h2 class="section-title" style="text-align:left">हमारे बारे में</h2>
+        <p>Singh Agro-Farm की इस वेबसाइट पर डेयरी और कृषि से जुड़ी जानकारी दी गई है। उत्पादों की उपलब्धता, कीमत और ऑर्डर के लिए हमारी टीम से सीधे संपर्क करें।</p>
+      </div>
+      <div class="about-box">
+        <div style="font-size:2rem">🌱 🐄</div>
+        <h3>Singh Agro-Farm</h3>
+        <p><strong>Founder:</strong> Gautam Singh</p>
+        <p>Dairy & Agriculture Website</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="sub">ऑर्डर, जानकारी या किसी भी पूछताछ के लिए संपर्क करें।</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>📞 Call / WhatsApp</h3>
+        <a href="tel:+919554160106">Call: 9554160106</a>
+        <a href="https://wa.me/919554160106" target="_blank" rel="noopener">WhatsApp: 9554160106</a>
+        <a href="tel:+919648160106">Call: 9648160106</a>
+        <a href="https://wa.me/919648160106" target="_blank" rel="noopener">WhatsApp: 9648160106</a>
+      </div>
+      <div class="contact-card">
+        <h3>✉️ Email & Instagram</h3>
+        <a href="mailto:gautamsingj1448@gmail.com">gautamsingj1448@gmail.com</a>
+        <div class="social">
+          <a href="https://www.instagram.com/singhabhi0.1?gwpx=N29xYzY5cXEzNWF3" target="_blank" rel="noopener">Instagram 1</a>
+          <a href="https://www.instagram.com/singhrishu0777?evlk=MXRuZDI0NGI2ZXFscg==" target="_blank" rel="noopener">Instagram 2</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>Singh Agro-Farm</strong><br>
+  <small>Founder: Gautam Singh · Dairy & Agriculture</small><br>
+  <small>© <span id="year"></span> Singh Agro-Farm. All rights reserved.</small>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
